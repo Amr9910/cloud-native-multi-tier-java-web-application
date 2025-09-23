@@ -66,3 +66,5 @@ MySQL will execute all of them on the accounts database.
 
 <img width="1389" height="632" alt="image" src="https://github.com/user-attachments/assets/fcac2d79-a777-40c5-a11e-1599163b1ce8" />
 
+<img width="981" height="619" alt="image" src="https://github.com/user-attachments/assets/a7153072-0924-43d1-b765-c500e6d608e4" />
+
