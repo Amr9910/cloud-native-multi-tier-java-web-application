@@ -62,4 +62,7 @@ accounts
 The file db_backub.sql contains SQL commands (like CREATE TABLE, INSERT INTO etc.).
 
 MySQL will execute all of them on the accounts database.
+<img width="1400" height="666" alt="image" src="https://github.com/user-attachments/assets/83ab4745-811f-4445-9965-eacdee999db0" />
+
+<img width="1389" height="632" alt="image" src="https://github.com/user-attachments/assets/fcac2d79-a777-40c5-a11e-1599163b1ce8" />
 
