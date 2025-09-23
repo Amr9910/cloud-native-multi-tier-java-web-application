@@ -1,6 +1,21 @@
 # cloud-native-multi-tier-java-web-application
 This project demonstrates building and deploying a multi-tier Java web application using AWS cloud services. It highlights the design of a cloud-native architecture that leverages AWS managed services (such as RDS, EC2, S3, and Elastic Load Balancer) to achieve scalability, high availability, and security.
 
+
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/4dc2c050-6ad4-4a6d-bc09-67ec783733de" />
+
+
+# Architecture Design
+
+This is a classic three-tier architecture:
+
+Presentation Layer (Web App Frontend): Autoscaling EC2 instances running Tomcat.
+
+Application Layer (Service Backend): Consists of RabbitMQ, MySQL, and Memcached instances.
+
+Data Layer (Database and Caching): MySQL for persistence and Memcached for caching.
+
+
 # Goals of project 
 
 Build applications designed for the cloud → not just migrated, but architected to take advantage of scalability, resilience, and automation.
@@ -19,11 +34,15 @@ Support modern architectures → such as microservices, where each service is in
 
 Enhance observability and security → integrate monitoring, logging, and security best practices.
 
+
 <img width="1155" height="709" alt="image" src="https://github.com/user-attachments/assets/0b6d6afb-fa16-4aa2-940b-9f9851bc4049" />
+
 
 <img width="1153" height="621" alt="image" src="https://github.com/user-attachments/assets/f8e24e4a-c70b-483f-9b7b-9c6d2440e2c6" />
 
+
 <img width="1168" height="743" alt="image" src="https://github.com/user-attachments/assets/f9f57693-ea07-4b2e-b45d-4ab5def0c9c3" />
+
 
 <img width="1182" height="692" alt="image" src="https://github.com/user-attachments/assets/a5a6687a-8d7a-4000-888e-c3a3e5dc87ba" />
 
