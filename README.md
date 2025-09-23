@@ -33,3 +33,33 @@ Enhance observability and security → integrate monitoring, logging, and securi
 
 <img width="1211" height="541" alt="image" src="https://github.com/user-attachments/assets/bdafadee-941d-43ff-b1ad-ae82c4be744a" />
 
+
+
+
+mysql
+→ This starts the MySQL client (the program used to connect to and work with a MySQL database).
+
+-h testdatabase.cl8iqwwc6jss.eu-west-1.rds.amazonaws.com
+→ The host (server address) where the database is running.
+
+In this case, it’s an AWS RDS instance.
+
+-u admin
+→ The username for the database login (admin).
+
+-padmin123
+→ The password for the user.
+
+Here it’s written directly (admin123).
+⚠️ More secure would be to use just -p (without the password) → then MySQL will ask you to type it.
+
+accounts
+→ The name of the database you want to work with.
+
+< src/main/resources/db_backub.sql
+→ This tells MySQL: “Instead of reading commands from the keyboard, read them from this file.”
+
+The file db_backub.sql contains SQL commands (like CREATE TABLE, INSERT INTO etc.).
+
+MySQL will execute all of them on the accounts database.
+
